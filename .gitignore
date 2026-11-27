@@ -12,9 +12,10 @@ build/
 CMakeCache.txt
 CMakeFiles/
 
-# 第三方框架（由课程 zip 提供，不入库）
-tests/googletest/
-tests/googlemock/
+# 第三方框架：tests/googletest 是课程提供的 1.12.1 版本，随工程一起提交
+tests/googletest/build/
+tests/googletest/googletest/build/
+tests/googlemock/build/
 
 # 编辑器 / 系统文件
 .vscode/

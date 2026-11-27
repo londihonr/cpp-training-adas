@@ -51,9 +51,8 @@ ctest --test-dir build --output-on-failure
 
 约定：
 
-- GoogleTest 使用课程提供版本（`cpp-training-start.zip` 的 `tests/googletest`），
-  按课程要求**未把第三方框架源码放入仓库**；构建前把它拷贝到对应实验目录的 `tests/` 下即可。
-  若本机已安装 GoogleTest，`tests/CMakeLists.txt` 会自动回退到 `find_package(GTest)`。
+- 每个实验目录都已附带课程提供的 GoogleTest 1.12.1（`tests/googletest`），拿到目录即可直接构建，无需额外准备。
+  若删除该目录，`tests/CMakeLists.txt` 会自动回退到本机已安装的 `find_package(GTest)`。
 - Windows 下 `mingw32-make` 无法解析含中文的工程路径（会报
   `No rule to make target .../实验1-.../src/Executor.cpp`），
   请按课件第 38 页在 ASCII 路径（如 `D:\workspace\cpp-training`）构建，或改用 Ninja / MSVC 生成器。

@@ -51,9 +51,8 @@
 
 依赖：CMake ≥ 3.14、支持 C++17 的 g++（如 MinGW-w64 8.1）、GoogleTest 1.12.1（课程提供版本）。
 
-本目录**不携带第三方框架源码**，按课程约定把 `cpp-training-start.zip` 里的
-`tests/googletest` 整个目录拷贝到本目录的 `tests/` 下即可；若本机已安装 GoogleTest，
-`tests/CMakeLists.txt` 会自动回退到 `find_package(GTest)`。
+本目录已附带课程提供的 GoogleTest 1.12.1（`tests/googletest`），拿到即可直接构建；
+若删除该目录，`tests/CMakeLists.txt` 会自动回退到本机已安装的 `find_package(GTest)`。
 
 ```bat
 :: Windows

@@ -47,8 +47,7 @@
 
 ## 构建与运行
 
-依赖：CMake ≥ 3.14、支持 C++17 的 g++、GoogleTest 1.12.1（课程提供版本，
-把 `cpp-training-start.zip` 的 `tests/googletest` 拷到本目录 `tests/` 下即可；已安装则自动 `find_package`）。
+依赖：CMake ≥ 3.14、支持 C++17 的 g++。GoogleTest 1.12.1 已随工程附带（`tests/googletest`），无需额外准备。
 
 ```bat
 script\build_and_run.bat

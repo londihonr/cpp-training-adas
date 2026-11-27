@@ -71,4 +71,4 @@ script\build_and_run.bat
 bash script/build_and_run.sh
 ```
 
-依赖与 GoogleTest 的放置方式同前；Windows 下请把工程放在 ASCII 路径构建。
+GoogleTest 1.12.1 已随工程附带（`tests/googletest`）；Windows 下请把工程放在 ASCII 路径构建。
